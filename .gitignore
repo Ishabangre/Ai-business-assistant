@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+data/*.db
