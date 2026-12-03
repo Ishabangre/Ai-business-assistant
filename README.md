@@ -395,5 +395,5 @@ The app is deployed on **Streamlit Community Cloud**:
 
 ## Author
 
-**YOUR NAME**
+**isha bangre**
 Submitted for the Codenixia AI / LLM / Automation Internship Program 
