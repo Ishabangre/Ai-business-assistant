@@ -5,6 +5,7 @@ An AI-powered business assistant built for the **Codenixia AI / LLM / Automation
 **Live App:** YOUR_STREAMLIT_LIVE_LINK
 **GitHub Repository:** YOUR_GITHUB_REPO_LINK
 **Demo Video:** YOUR_DEMO_VIDEO_LINK
+**Admin Dashboard login password:** Codenixia
 
 ---
 
@@ -323,7 +324,7 @@ The Admin Dashboard is password protected because it contains personal data (nam
 ### Setting or changing the password
 
 - **Locally:** set `ADMIN_PASSWORD` in the `.env` file and restart the app.
-- **Deployed:** set `ADMIN_PASSWORD = "your_password"` in **Settings, Secrets** on Streamlit Community Cloud.
+- **Deployed:** set `ADMIN_PASSWORD = "codenixia"` in **Settings, Secrets** on Streamlit Community Cloud.
 
 The app reads Streamlit Secrets first and falls back to `.env`. If no password is configured, the dashboard refuses to open.
 
