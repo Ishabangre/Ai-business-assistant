@@ -86,6 +86,7 @@ An AI-powered business assistant built for the **Codenixia AI / LLM / Automation
 ---
 
 ## Architecture
+![Architecture Diagram](docs/architecture_diagram.png)
 
 ```
                          +----------------------+
