@@ -6,7 +6,7 @@ An AI-powered business assistant built for the **Codenixia AI / LLM / Automation
 
 **GitHub Repository:** https://github.com/Ishabangre/Ai-business-assistant
 
-**Demo Video:** YOUR_DEMO_VIDEO_LINK
+**Demo Video:** https://drive.google.com/file/d/1cUEm6X8x-2TjRpZlfCAYdosQzEmygYl_/view?usp=sharing
 
 **Admin Dashboard login password:** Codenixia
 
