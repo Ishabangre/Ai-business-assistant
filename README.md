@@ -2,7 +2,7 @@
 
 An AI-powered business assistant built for the **Codenixia AI / LLM / Automation Internship Program (Round 1 Assessment)**. It combines an LLM chatbot with Retrieval-Augmented Generation (RAG), a lead capture form, automated email workflows, and an admin dashboard in one Streamlit application.
 
-**Live App:** YOUR_STREAMLIT_LIVE_LINK
+**Live App:** https://codenixia-ai-assistant.streamlit.app/
 
 **GitHub Repository:** YOUR_GITHUB_REPO_LINK
 
