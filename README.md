@@ -4,7 +4,7 @@ An AI-powered business assistant built for the **Codenixia AI / LLM / Automation
 
 **Live App:** https://codenixia-ai-assistant.streamlit.app/
 
-**GitHub Repository:** YOUR_GITHUB_REPO_LINK
+**GitHub Repository:** https://github.com/Ishabangre/Ai-business-assistant
 
 **Demo Video:** YOUR_DEMO_VIDEO_LINK
 
